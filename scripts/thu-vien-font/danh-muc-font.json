@@ -1,0 +1,563 @@
+{
+  "groups": [
+    {
+      "folder": "01_Thiep_cuoi_mem_mai",
+      "id": "cuoi-mem-mai",
+      "label": "Thiệp cưới mềm mại"
+    },
+    {
+      "folder": "02_Viet_tay",
+      "id": "viet-tay",
+      "label": "Viết tay"
+    },
+    {
+      "folder": "03_Toi_gian_hien_dai",
+      "id": "toi-gian-hien-dai",
+      "label": "Tối giản hiện đại"
+    },
+    {
+      "folder": "04_Co_dien_sang_trong",
+      "id": "co-dien-sang-trong",
+      "label": "Cổ điển sang trọng"
+    },
+    {
+      "folder": "05_Cung_cap_manh_me",
+      "id": "cung-cap-manh-me",
+      "label": "Cứng cáp mạnh mẽ"
+    },
+    {
+      "folder": "06_De_thuong_sinh_nhat",
+      "id": "de-thuong-sinh-nhat",
+      "label": "Dễ thương sinh nhật"
+    },
+    {
+      "folder": "07_Noi_dung_Tieng_Viet",
+      "id": "noi-dung-tieng-viet",
+      "label": "Nội dung tiếng Việt"
+    }
+  ],
+  "fonts": [
+    {
+      "name": "Great Vibes",
+      "category": "cuoi-mem-mai",
+      "groups": [
+        "cuoi-mem-mai"
+      ],
+      "file": "01_Thiep_cuoi_mem_mai/Great_Vibes.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/greatvibes/GreatVibes-Regular.ttf",
+      "license": "OFL",
+      "bytes": 457588,
+      "vietnamese": true
+    },
+    {
+      "name": "Allura",
+      "category": "cuoi-mem-mai",
+      "groups": [
+        "cuoi-mem-mai"
+      ],
+      "file": "01_Thiep_cuoi_mem_mai/Allura.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/allura/Allura-Regular.ttf",
+      "license": "OFL",
+      "bytes": 246632,
+      "vietnamese": true
+    },
+    {
+      "name": "Alex Brush",
+      "category": "cuoi-mem-mai",
+      "groups": [
+        "cuoi-mem-mai"
+      ],
+      "file": "01_Thiep_cuoi_mem_mai/Alex_Brush.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/alexbrush/AlexBrush-Regular.ttf",
+      "license": "OFL",
+      "bytes": 116244,
+      "vietnamese": true
+    },
+    {
+      "name": "Dancing Script",
+      "category": "cuoi-mem-mai",
+      "groups": [
+        "cuoi-mem-mai"
+      ],
+      "file": "01_Thiep_cuoi_mem_mai/Dancing_Script.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/dancingscript/DancingScript[wght].ttf",
+      "license": "OFL",
+      "bytes": 133636,
+      "vietnamese": true
+    },
+    {
+      "name": "Pinyon Script",
+      "category": "cuoi-mem-mai",
+      "groups": [
+        "cuoi-mem-mai"
+      ],
+      "file": "01_Thiep_cuoi_mem_mai/Pinyon_Script.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/pinyonscript/PinyonScript-Regular.ttf",
+      "license": "OFL",
+      "bytes": 151412,
+      "vietnamese": true
+    },
+    {
+      "name": "Corinthia",
+      "category": "cuoi-mem-mai",
+      "groups": [
+        "cuoi-mem-mai"
+      ],
+      "file": "01_Thiep_cuoi_mem_mai/Corinthia.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/corinthia/Corinthia-Regular.ttf",
+      "license": "OFL",
+      "bytes": 222456,
+      "vietnamese": true
+    },
+    {
+      "name": "Ephesis",
+      "category": "cuoi-mem-mai",
+      "groups": [
+        "cuoi-mem-mai"
+      ],
+      "file": "01_Thiep_cuoi_mem_mai/Ephesis.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/ephesis/Ephesis-Regular.ttf",
+      "license": "OFL",
+      "bytes": 142188,
+      "vietnamese": true
+    },
+    {
+      "name": "Parisienne",
+      "category": "cuoi-mem-mai",
+      "groups": [
+        "cuoi-mem-mai"
+      ],
+      "file": "01_Thiep_cuoi_mem_mai/Parisienne.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/parisienne/Parisienne-Regular.ttf",
+      "license": "OFL",
+      "bytes": 61248,
+      "vietnamese": false
+    },
+    {
+      "name": "Caveat",
+      "category": "viet-tay",
+      "groups": [
+        "viet-tay"
+      ],
+      "file": "02_Viet_tay/Caveat.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/caveat/Caveat[wght].ttf",
+      "license": "OFL",
+      "bytes": 403648,
+      "vietnamese": false
+    },
+    {
+      "name": "Patrick Hand",
+      "category": "viet-tay",
+      "groups": [
+        "viet-tay"
+      ],
+      "file": "02_Viet_tay/Patrick_Hand.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/patrickhand/PatrickHand-Regular.ttf",
+      "license": "OFL",
+      "bytes": 214772,
+      "vietnamese": true
+    },
+    {
+      "name": "Mali",
+      "category": "viet-tay",
+      "groups": [
+        "viet-tay",
+        "noi-dung-tieng-viet"
+      ],
+      "file": "02_Viet_tay/Mali.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/mali/Mali-Regular.ttf",
+      "license": "OFL",
+      "bytes": 112756,
+      "vietnamese": true
+    },
+    {
+      "name": "Pacifico",
+      "category": "viet-tay",
+      "groups": [
+        "viet-tay"
+      ],
+      "file": "02_Viet_tay/Pacifico.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/pacifico/Pacifico-Regular.ttf",
+      "license": "OFL",
+      "bytes": 329380,
+      "vietnamese": true
+    },
+    {
+      "name": "Satisfy",
+      "category": "viet-tay",
+      "groups": [
+        "viet-tay"
+      ],
+      "file": "02_Viet_tay/Satisfy.ttf",
+      "source": "https://github.com/google/fonts/blob/main/apache/satisfy/Satisfy-Regular.ttf",
+      "license": "APACHE",
+      "bytes": 47928,
+      "vietnamese": false
+    },
+    {
+      "name": "Sacramento",
+      "category": "viet-tay",
+      "groups": [
+        "viet-tay"
+      ],
+      "file": "02_Viet_tay/Sacramento.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/sacramento/Sacramento-Regular.ttf",
+      "license": "OFL",
+      "bytes": 79696,
+      "vietnamese": false
+    },
+    {
+      "name": "Kalam",
+      "category": "viet-tay",
+      "groups": [
+        "viet-tay"
+      ],
+      "file": "02_Viet_tay/Kalam.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/kalam/Kalam-Regular.ttf",
+      "license": "OFL",
+      "bytes": 427360,
+      "vietnamese": false
+    },
+    {
+      "name": "Be Vietnam Pro",
+      "category": "toi-gian-hien-dai",
+      "groups": [
+        "toi-gian-hien-dai",
+        "noi-dung-tieng-viet"
+      ],
+      "file": "03_Toi_gian_hien_dai/Be_Vietnam_Pro.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bevietnampro/BeVietnamPro-Regular.ttf",
+      "license": "OFL",
+      "bytes": 132948,
+      "vietnamese": true
+    },
+    {
+      "name": "Montserrat",
+      "category": "toi-gian-hien-dai",
+      "groups": [
+        "toi-gian-hien-dai",
+        "noi-dung-tieng-viet"
+      ],
+      "file": "03_Toi_gian_hien_dai/Montserrat.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/montserrat/Montserrat[wght].ttf",
+      "license": "OFL",
+      "bytes": 744936,
+      "vietnamese": true
+    },
+    {
+      "name": "Roboto",
+      "category": "toi-gian-hien-dai",
+      "groups": [
+        "toi-gian-hien-dai",
+        "noi-dung-tieng-viet"
+      ],
+      "file": "03_Toi_gian_hien_dai/Roboto.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/roboto/Roboto[wdth,wght].ttf",
+      "license": "OFL",
+      "bytes": 488584,
+      "vietnamese": true
+    },
+    {
+      "name": "Inter",
+      "category": "toi-gian-hien-dai",
+      "groups": [
+        "toi-gian-hien-dai"
+      ],
+      "file": "03_Toi_gian_hien_dai/Inter.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/inter/Inter[opsz,wght].ttf",
+      "license": "OFL",
+      "bytes": 876576,
+      "vietnamese": true
+    },
+    {
+      "name": "Poppins",
+      "category": "toi-gian-hien-dai",
+      "groups": [
+        "toi-gian-hien-dai"
+      ],
+      "file": "03_Toi_gian_hien_dai/Poppins.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/poppins/Poppins-Regular.ttf",
+      "license": "OFL",
+      "bytes": 160316,
+      "vietnamese": false
+    },
+    {
+      "name": "Lato",
+      "category": "toi-gian-hien-dai",
+      "groups": [
+        "toi-gian-hien-dai"
+      ],
+      "file": "03_Toi_gian_hien_dai/Lato.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/lato/Lato-Regular.ttf",
+      "license": "OFL",
+      "bytes": 656568,
+      "vietnamese": true
+    },
+    {
+      "name": "Raleway",
+      "category": "toi-gian-hien-dai",
+      "groups": [
+        "toi-gian-hien-dai"
+      ],
+      "file": "03_Toi_gian_hien_dai/Raleway.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/raleway/Raleway[wght].ttf",
+      "license": "OFL",
+      "bytes": 312352,
+      "vietnamese": true
+    },
+    {
+      "name": "Open Sans",
+      "category": "toi-gian-hien-dai",
+      "groups": [
+        "toi-gian-hien-dai",
+        "noi-dung-tieng-viet"
+      ],
+      "file": "03_Toi_gian_hien_dai/Open_Sans.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/opensans/OpenSans[wdth,wght].ttf",
+      "license": "OFL",
+      "bytes": 532636,
+      "vietnamese": true
+    },
+    {
+      "name": "Playfair Display",
+      "category": "co-dien-sang-trong",
+      "groups": [
+        "co-dien-sang-trong"
+      ],
+      "file": "04_Co_dien_sang_trong/Playfair_Display.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/playfairdisplay/PlayfairDisplay[wght].ttf",
+      "license": "OFL",
+      "bytes": 300724,
+      "vietnamese": true
+    },
+    {
+      "name": "Cormorant Garamond",
+      "category": "co-dien-sang-trong",
+      "groups": [
+        "co-dien-sang-trong"
+      ],
+      "file": "04_Co_dien_sang_trong/Cormorant_Garamond.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/cormorantgaramond/CormorantGaramond[wght].ttf",
+      "license": "OFL",
+      "bytes": 1195560,
+      "vietnamese": true
+    },
+    {
+      "name": "EB Garamond",
+      "category": "co-dien-sang-trong",
+      "groups": [
+        "co-dien-sang-trong"
+      ],
+      "file": "04_Co_dien_sang_trong/EB_Garamond.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/ebgaramond/EBGaramond[wght].ttf",
+      "license": "OFL",
+      "bytes": 851176,
+      "vietnamese": true
+    },
+    {
+      "name": "Lora",
+      "category": "co-dien-sang-trong",
+      "groups": [
+        "co-dien-sang-trong",
+        "noi-dung-tieng-viet"
+      ],
+      "file": "04_Co_dien_sang_trong/Lora.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/lora/Lora[wght].ttf",
+      "license": "OFL",
+      "bytes": 212196,
+      "vietnamese": true
+    },
+    {
+      "name": "Libre Baskerville",
+      "category": "co-dien-sang-trong",
+      "groups": [
+        "co-dien-sang-trong"
+      ],
+      "file": "04_Co_dien_sang_trong/Libre_Baskerville.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/librebaskerville/LibreBaskerville[wght].ttf",
+      "license": "OFL",
+      "bytes": 171900,
+      "vietnamese": false
+    },
+    {
+      "name": "Cinzel",
+      "category": "co-dien-sang-trong",
+      "groups": [
+        "co-dien-sang-trong"
+      ],
+      "file": "04_Co_dien_sang_trong/Cinzel.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/cinzel/Cinzel[wght].ttf",
+      "license": "OFL",
+      "bytes": 125468,
+      "vietnamese": false
+    },
+    {
+      "name": "Spectral",
+      "category": "co-dien-sang-trong",
+      "groups": [
+        "co-dien-sang-trong"
+      ],
+      "file": "04_Co_dien_sang_trong/Spectral.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/spectral/Spectral-Regular.ttf",
+      "license": "OFL",
+      "bytes": 261088,
+      "vietnamese": true
+    },
+    {
+      "name": "Prata",
+      "category": "co-dien-sang-trong",
+      "groups": [
+        "co-dien-sang-trong"
+      ],
+      "file": "04_Co_dien_sang_trong/Prata.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/prata/Prata-Regular.ttf",
+      "license": "OFL",
+      "bytes": 101284,
+      "vietnamese": true
+    },
+    {
+      "name": "Oswald",
+      "category": "cung-cap-manh-me",
+      "groups": [
+        "cung-cap-manh-me"
+      ],
+      "file": "05_Cung_cap_manh_me/Oswald.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/oswald/Oswald[wght].ttf",
+      "license": "OFL",
+      "bytes": 172088,
+      "vietnamese": true
+    },
+    {
+      "name": "Anton",
+      "category": "cung-cap-manh-me",
+      "groups": [
+        "cung-cap-manh-me"
+      ],
+      "file": "05_Cung_cap_manh_me/Anton.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/anton/Anton-Regular.ttf",
+      "license": "OFL",
+      "bytes": 170812,
+      "vietnamese": true
+    },
+    {
+      "name": "Bebas Neue",
+      "category": "cung-cap-manh-me",
+      "groups": [
+        "cung-cap-manh-me"
+      ],
+      "file": "05_Cung_cap_manh_me/Bebas_Neue.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bebasneue/BebasNeue-Regular.ttf",
+      "license": "OFL",
+      "bytes": 61400,
+      "vietnamese": false
+    },
+    {
+      "name": "League Spartan",
+      "category": "cung-cap-manh-me",
+      "groups": [
+        "cung-cap-manh-me"
+      ],
+      "file": "05_Cung_cap_manh_me/League_Spartan.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/leaguespartan/LeagueSpartan[wght].ttf",
+      "license": "OFL",
+      "bytes": 95116,
+      "vietnamese": true
+    },
+    {
+      "name": "Roboto Condensed",
+      "category": "cung-cap-manh-me",
+      "groups": [
+        "cung-cap-manh-me"
+      ],
+      "file": "05_Cung_cap_manh_me/Roboto_Condensed.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/robotocondensed/RobotoCondensed[wght].ttf",
+      "license": "OFL",
+      "bytes": 371616,
+      "vietnamese": true
+    },
+    {
+      "name": "Baloo 2",
+      "category": "de-thuong-sinh-nhat",
+      "groups": [
+        "de-thuong-sinh-nhat"
+      ],
+      "file": "06_De_thuong_sinh_nhat/Baloo_2.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/baloo2/Baloo2[wght].ttf",
+      "license": "OFL",
+      "bytes": 683200,
+      "vietnamese": true
+    },
+    {
+      "name": "Nunito",
+      "category": "de-thuong-sinh-nhat",
+      "groups": [
+        "de-thuong-sinh-nhat"
+      ],
+      "file": "06_De_thuong_sinh_nhat/Nunito.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/nunito/Nunito[wght].ttf",
+      "license": "OFL",
+      "bytes": 276932,
+      "vietnamese": true
+    },
+    {
+      "name": "Fredoka",
+      "category": "de-thuong-sinh-nhat",
+      "groups": [
+        "de-thuong-sinh-nhat"
+      ],
+      "file": "06_De_thuong_sinh_nhat/Fredoka.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/fredoka/Fredoka[wdth,wght].ttf",
+      "license": "OFL",
+      "bytes": 159184,
+      "vietnamese": false
+    },
+    {
+      "name": "Comic Neue",
+      "category": "de-thuong-sinh-nhat",
+      "groups": [
+        "de-thuong-sinh-nhat"
+      ],
+      "file": "06_De_thuong_sinh_nhat/Comic_Neue.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/comicneue/ComicNeue-Regular.ttf",
+      "license": "OFL",
+      "bytes": 57248,
+      "vietnamese": false
+    },
+    {
+      "name": "Comfortaa",
+      "category": "de-thuong-sinh-nhat",
+      "groups": [
+        "de-thuong-sinh-nhat"
+      ],
+      "file": "06_De_thuong_sinh_nhat/Comfortaa.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/comfortaa/Comfortaa[wght].ttf",
+      "license": "OFL",
+      "bytes": 201756,
+      "vietnamese": true
+    },
+    {
+      "name": "Noto Sans",
+      "category": "noi-dung-tieng-viet",
+      "groups": [
+        "noi-dung-tieng-viet"
+      ],
+      "file": "07_Noi_dung_Tieng_Viet/Noto_Sans.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/notosans/NotoSans[wdth,wght].ttf",
+      "license": "OFL",
+      "bytes": 2049096,
+      "vietnamese": true
+    },
+    {
+      "name": "Noto Serif",
+      "category": "noi-dung-tieng-viet",
+      "groups": [
+        "noi-dung-tieng-viet"
+      ],
+      "file": "07_Noi_dung_Tieng_Viet/Noto_Serif.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/notoserif/NotoSerif[wdth,wght].ttf",
+      "license": "OFL",
+      "bytes": 1887192,
+      "vietnamese": true
+    }
+  ]
+}
